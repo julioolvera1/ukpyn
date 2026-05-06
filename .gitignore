@@ -220,6 +220,7 @@ codex.md
 
 # Large data files
 examples/ukpn-primary-transformer-power-flow-historic-half-hourly.csv
+data/output/
 
 # Tutorial-generated export artifacts
 tutorials/export.csv
